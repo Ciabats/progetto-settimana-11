@@ -84,7 +84,7 @@ h2 {
 .page {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 72px 32px 40px;
+  padding: 24px 32px 40px;
 }
 
 .page-section {
@@ -287,6 +287,35 @@ h2 {
   top: 16px;
   right: 32px;
   z-index: 5;
+}
+
+/*barra superiore */
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 36px;
+  padding: 20px 72px 0;
+}
+
+.top-nav__item {
+  border: 0;
+  background: transparent;
+  padding: 6px 0;
+
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  transition: color 0.15s;
+}
+
+/* al passaggio del mouse */
+.top-nav__item:hover,
+.top-nav__item:focus-visible {
+  color: var(--text);
 }
 
 /*  card brani  */
@@ -795,7 +824,8 @@ h2 {
   }
 
   .sidebar,
-  .theme-toggle--floating {
+  .theme-toggle--floating,
+  .top-nav {
     display: none;
   }
 

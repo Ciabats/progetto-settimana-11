@@ -1,9 +1,9 @@
-import { Outlet } from 'react-router-dom'
-import MobileBar from './MobileBar'
-import Player from './Player'
-import Sidebar from './Sidebar'
-import ThemeToggle from './ThemeToggle'
-
+import { Outlet } from "react-router-dom";
+import MobileBar from "./MobileBar";
+import Player from "./Player";
+import Sidebar from "./Sidebar";
+import ThemeToggle from "./ThemeToggle";
+import TopNav from "./TopNav";
 
 export default function Layout() {
   return (
@@ -13,10 +13,11 @@ export default function Layout() {
         <MobileBar />
         <ThemeToggle className="theme-toggle--floating" />
         <main className="app-content" id="contenuto">
+          <TopNav />
           <Outlet />
         </main>
         <Player />
       </div>
     </div>
-  )
+  );
 }
